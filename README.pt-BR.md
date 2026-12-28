@@ -23,7 +23,7 @@ Sou engenheiro de software sênior, com mais de 7 anos em React, Vue.js e TypeSc
 
 **Uma plataforma interna de mercado de capitais que os colaboradores usam todos os dias.** Como tech lead, liderei a equipe de quatro pessoas que a mantinha e desenvolvi novas funcionalidades em Vue.js, TypeScript e Python. Também desenhei a arquitetura de uma funcionalidade de gestão de garantias e documentei a proposta para a diretoria.
 
-**Um cluster Kubernetes na AWS, criado do zero.** Eu o criei no Amazon EKS e amplio com Terraform a infraestrutura que a empresa já tinha. Por delegação do diretor de tecnologia, também coordenei um projeto de segurança de rede para toda a empresa, dos requisitos à produção.
+**Um cluster Kubernetes na AWS, criado do zero.** Eu o criei no Amazon EKS para os projetos de IA da empresa e, com Terraform, amplio a infraestrutura que ela já tinha. Por delegação do diretor de tecnologia, também coordenei um projeto de segurança de rede para toda a empresa, dos requisitos à produção.
 
 **Um sistema interno que a empresa inteira adotou.** Como engenheiro sênior, desenvolvi com o tech lead da época uma aplicação web para gerenciar dados sensíveis. Eu a apresentei a toda a empresa, que adotou o processo.
 

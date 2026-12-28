@@ -23,7 +23,7 @@ I'm a senior software engineer with 7+ years in React, Vue.js and TypeScript acr
 
 **An internal capital markets platform that employees use every day.** As tech lead, I led the team of four that maintained it and built new features in Vue.js, TypeScript and Python. I also designed the architecture for a guarantee management feature and documented the proposal for the company's directors.
 
-**A Kubernetes cluster on AWS, created from scratch.** I built it on Amazon EKS, and I extend the company's existing infrastructure with Terraform. On behalf of the Director of Technology, I also coordinated a company-wide network security project, from requirements to production.
+**A Kubernetes cluster on AWS, created from scratch.** I built it on Amazon EKS for the company's AI projects, and I use Terraform to extend the infrastructure already in place. On behalf of the Director of Technology, I also coordinated a company-wide network security project, from requirements to production.
 
 **An internal system the whole company adopted.** As a senior engineer, I built a web application for managing sensitive data with my tech lead at the time. I presented it to the whole company, which adopted the process.
 
