@@ -13,19 +13,19 @@
 </picture>
 </p>
 
-**I build the web platforms people use at work, and the cloud infrastructure they run on.**
+**I've built web platforms that people use at work. Now I work on cloud infrastructure.**
 
-I'm a senior software engineer with 7+ years in React, Vue.js and TypeScript across fintech, agribusiness and healthcare. Today I work on AWS and Kubernetes at a Brazilian capital markets company. Before that, I led a full-stack team of four there. I'm based in Natal, Brazil (UTC−3), and work remotely.
+I'm a senior full-stack engineer with 7+ years in software. I've built web platforms in React, Vue.js and TypeScript for fintech, agribusiness and healthcare. Today I work with AWS and Kubernetes at a Brazilian capital markets company, where I previously led a full-stack team of four. I'm based in Natal, Brazil (UTC−3), and work remotely.
 
 <a href="mailto:yongcchiu@gmail.com?subject=From%20your%20GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-en-dark.svg"><img src="assets/email-en-light.svg" alt="Email me" height="44"></picture></a> <a href="https://www.linkedin.com/in/chiuyc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" height="44"></picture></a>
 
 ## Selected work
 
-**An internal capital markets platform that employees use every day.** As tech lead, I led the team of four that maintained it and built new features in Vue.js, TypeScript and Python. I also designed the architecture for a guarantee management feature and documented the proposal for the company's directors.
+**An internal capital markets platform that employees use every day.** As tech lead, I led the team of four that maintained it, three of them senior engineers, and built new features in Vue.js, TypeScript and Python. I also designed the architecture for a guarantee management feature and documented the proposal for the company's directors.
 
 **A Kubernetes cluster on AWS, created from scratch.** I built it on Amazon EKS for the company's AI projects, and I use Terraform to extend the infrastructure already in place. On behalf of the Director of Technology, I also coordinated a company-wide network security project, from requirements to production.
 
-**An internal system the whole company adopted.** As a senior engineer, I built a web application for managing sensitive data with my tech lead at the time. I presented it to the whole company, which adopted the process.
+**An internal system for managing sensitive data.** As a senior engineer, I built it with my tech lead at the time, in React, Remix and TypeScript. I presented it to the whole company, which adopted the process.
 
 ## Career
 
@@ -58,8 +58,8 @@ I build it with AI coding agents. I make the technical decisions, review the cod
 | | |
 |---|---|
 | **Front&nbsp;end** | React, Vue.js, TypeScript, Next.js, Remix, Tailwind CSS, Storybook |
-| **Back&nbsp;end** | Node.js, Python (Django), PostgreSQL, REST APIs |
-| **Cloud** | AWS (EKS, VPC, IAM, S3, API Gateway), Kubernetes, Terraform, Docker, Argo CD |
+| **Back&nbsp;end** | Node.js, NestJS, Python (Django), PostgreSQL, MongoDB, REST APIs |
+| **Cloud** | AWS (EKS, VPC, IAM, S3, API Gateway), Kubernetes, Terraform, Docker, Argo CD, CircleCI |
 
 ## Contact
 
