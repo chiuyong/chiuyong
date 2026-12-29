@@ -21,9 +21,9 @@ I'm a senior full-stack engineer with 7+ years in software. I've built web platf
 
 ## Selected work
 
-**An internal capital markets platform that employees use every day.** As tech lead, I led the team of four that maintained it, three of them senior engineers, and built new features in Vue.js, TypeScript and Python. I also designed the architecture for a guarantee management feature and documented the proposal for the company's directors.
+**An internal capital markets platform that employees use every day.** As tech lead, I led the team of four that maintained it, three of them senior engineers, and built new features in Vue.js, TypeScript and Python. I also brought Domain-Driven Design and system design into product discovery sessions with the team.
 
-**A Kubernetes cluster on AWS, created from scratch.** I built it on Amazon EKS for the company's AI projects, and I use Terraform to extend the infrastructure already in place. On behalf of the Director of Technology, I also coordinated a company-wide network security project, from requirements to production.
+**A Kubernetes cluster on AWS, created from scratch.** I built it on Amazon EKS for the company's AI projects, and I automate AWS configuration with Terraform. On behalf of the Director of Technology, I also coordinated a company-wide network security project: I tracked vendors and deadlines, reported to directors and tested the results.
 
 **An internal system for managing sensitive data.** As a senior engineer, I built it with my tech lead at the time, in React, Remix and TypeScript. I presented it to the whole company, which adopted the process.
 

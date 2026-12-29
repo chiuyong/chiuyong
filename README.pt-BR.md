@@ -21,9 +21,9 @@ Sou engenheiro full-stack sênior, com mais de 7 anos na área de software. Cons
 
 ## Trabalhos em destaque
 
-**Uma plataforma interna de mercado de capitais que os colaboradores usam todos os dias.** Como tech lead, liderei a equipe de quatro pessoas que a mantinha, com três engenheiros seniores, e desenvolvi novas funcionalidades em Vue.js, TypeScript e Python. Também desenhei a arquitetura de uma funcionalidade de gestão de garantias e documentei a proposta para a diretoria.
+**Uma plataforma interna de mercado de capitais que os colaboradores usam todos os dias.** Como tech lead, liderei a equipe de quatro pessoas que a mantinha, com três engenheiros seniores, e desenvolvi novas funcionalidades em Vue.js, TypeScript e Python. Também adotei Domain-Driven Design e system design nas reuniões de discovery do produto com a equipe.
 
-**Um cluster Kubernetes na AWS, criado do zero.** Eu o criei no Amazon EKS para os projetos de IA da empresa e, com Terraform, amplio a infraestrutura que ela já tinha. Por delegação do diretor de tecnologia, também coordenei um projeto de segurança de rede para toda a empresa, dos requisitos à produção.
+**Um cluster Kubernetes na AWS, criado do zero.** Eu o criei no Amazon EKS para os projetos de IA da empresa e automatizo configurações da AWS com Terraform. Por delegação do diretor de tecnologia, também coordenei um projeto de segurança de rede para toda a empresa: acompanhei fornecedores e prazos, informei a diretoria e testei as entregas.
 
 **Um sistema interno para gerenciar dados sensíveis.** Como engenheiro sênior, eu o desenvolvi com o tech lead da época, em React, Remix e TypeScript, e o apresentei a toda a empresa, que adotou o processo.
 
