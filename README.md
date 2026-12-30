@@ -15,6 +15,8 @@
 
 7+ years in software, across capital markets, healthcare and farm credit. Today I work on cloud infrastructure, remotely from Brazil (UTC−3).
 
+<a href="https://chiuyong.dev/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-en-dark.svg"><img src="assets/site-en-light.svg" alt="Open chiuyong.dev" height="44"></picture></a>
+
 ## Work I’ve delivered
 
 At Vert Capital, a Brazilian capital markets company, from 2022 to today.

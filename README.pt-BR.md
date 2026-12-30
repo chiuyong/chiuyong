@@ -15,6 +15,8 @@
 
 Mais de 7 anos em software: mercado de capitais, saúde e crédito rural. Hoje trabalho com infraestrutura de nuvem, remotamente do Brasil (UTC−3).
 
+<a href="https://chiuyong.dev/pt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-pt-dark.svg"><img src="assets/site-pt-light.svg" alt="Abrir chiuyong.dev" height="44"></picture></a>
+
 ## Trabalhos entregues
 
 Na Vert Capital, empresa brasileira do mercado de capitais, de 2022 até hoje.
