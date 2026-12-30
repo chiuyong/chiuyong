@@ -32,7 +32,7 @@ At Vert Capital, a Brazilian capital markets company, from 2022 to today.
 
 **Kubernetes cluster on AWS.** I built it from scratch on Amazon EKS for the company’s AI projects.
 
-**Sensitive-data system.** As a senior engineer, I built it with my tech lead in React, Remix, React Router, TanStack Query and TypeScript. The whole company adopted it.
+**Sensitive-data system.** As a senior engineer, I built it with my tech lead in React, Remix, React Router, TanStack Query and TypeScript. I presented it to the whole company, which adopted the process.
 
 ## Manual Dev, my own product
 

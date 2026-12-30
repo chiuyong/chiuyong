@@ -32,7 +32,7 @@ Na Vert Capital, empresa brasileira do mercado de capitais, de 2022 até hoje.
 
 **Cluster Kubernetes na AWS.** Criei do zero, no Amazon EKS, para os projetos de IA da empresa.
 
-**Sistema de dados sensíveis.** Como engenheiro sênior, construí com meu tech lead, em React, Remix, React Router, TanStack Query e TypeScript. A empresa inteira o adotou.
+**Sistema de dados sensíveis.** Como engenheiro sênior, construí com meu tech lead, em React, Remix, React Router, TanStack Query e TypeScript. Apresentei à empresa inteira, que adotou o processo.
 
 ## Manual Dev, meu produto
 
