@@ -9,7 +9,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-en-dark-mobile.webp">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/hero-en-light-mobile.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.webp">
-  <img src="assets/hero-en-light.webp" alt="Hi, I’m Chiu Yong. Senior full-stack engineer, from React to AWS. 3D scene: a request leaves the screen, goes through the API and the database, and reaches the cloud." width="100%">
+  <img src="assets/hero-en-light.webp" alt="Hi, I’m Chiu Yong. Senior full-stack engineer, from React to AWS. 3D scene: on a desk, a screen with a request, a metal ring and disks that stand for the API and the database." width="100%">
 </picture>
 </p>
 
@@ -26,7 +26,7 @@ At Vert Capital, a Brazilian capital markets company, from 2022 to today.
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-dark-mobile.webp">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/work-light-mobile.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.webp">
-  <img src="assets/work-light.webp" alt="Three metal and glass objects, in the order of the text below: capital markets platform (the largest), Kubernetes cluster and sensitive-data system." width="100%">
+  <img src="assets/work-light.webp" alt="Three 3D objects on a desk, in the order of the text below: a monitor with an illustrative dashboard, a set of hexagons that stands for the Kubernetes cluster, and data disks with a padlock." width="100%">
 </picture>
 </p>
 
@@ -40,10 +40,10 @@ At Vert Capital, a Brazilian capital markets company, from 2022 to today.
 
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/product-en-dark-mobile.webp">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/product-en-light-mobile.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/product-en-dark.webp">
-  <img src="assets/product-en-light.webp" alt="Manual Dev on desktop and phone, with content in Portuguese: a question about database locks in simultaneous transfers and a lesson on performance and scalability." width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/product-dark-mobile.webp">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/product-light-mobile.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/product-dark.webp">
+  <img src="assets/product-light.webp" alt="Manual Dev on a monitor on a 3D desk: a question from the assessment, in Portuguese." width="100%">
 </picture>
 </p>
 

@@ -9,7 +9,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-pt-dark-mobile.webp">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/hero-pt-light-mobile.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-pt-dark.webp">
-  <img src="assets/hero-pt-light.webp" alt="Olá, sou Chiu Yong. Engenheiro full-stack sênior, do React à AWS. Cena 3D: um pedido sai da tela, passa pela API e pelo banco de dados e chega à nuvem." width="100%">
+  <img src="assets/hero-pt-light.webp" alt="Olá, sou Chiu Yong. Engenheiro full-stack sênior, do React à AWS. Cena 3D: sobre uma mesa, uma tela com um pedido, um anel de metal e discos que representam a API e o banco de dados." width="100%">
 </picture>
 </p>
 
@@ -26,7 +26,7 @@ Na Vert Capital, empresa brasileira do mercado de capitais, de 2022 até hoje.
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-dark-mobile.webp">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/work-light-mobile.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.webp">
-  <img src="assets/work-light.webp" alt="Três objetos em metal e vidro, na ordem dos textos abaixo: plataforma de mercado de capitais (o maior), cluster Kubernetes e sistema de dados sensíveis." width="100%">
+  <img src="assets/work-light.webp" alt="Três objetos em 3D sobre uma mesa, na ordem dos textos abaixo: um monitor com um painel ilustrativo, um conjunto de hexágonos que representa o cluster Kubernetes e discos de dados com um cadeado." width="100%">
 </picture>
 </p>
 
@@ -40,10 +40,10 @@ Na Vert Capital, empresa brasileira do mercado de capitais, de 2022 até hoje.
 
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/product-pt-dark-mobile.webp">
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/product-pt-light-mobile.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/product-pt-dark.webp">
-  <img src="assets/product-pt-light.webp" alt="Manual Dev no computador e no celular, com conteúdo em português: uma questão sobre travas no banco em transferências simultâneas e uma aula sobre performance e escalabilidade." width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/product-dark-mobile.webp">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/product-light-mobile.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/product-dark.webp">
+  <img src="assets/product-light.webp" alt="Manual Dev em um monitor sobre uma mesa em 3D: uma questão do diagnóstico, em português." width="100%">
 </picture>
 </p>
 
