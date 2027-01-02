@@ -84,7 +84,7 @@ Plataforma de estudo para engenheiros de software, em desenvolvimento ativo: 395
 
 - **Vert Capital**, securitizadora e administradora de fundos com mais de R$ 142 bilhões em emissões acumuladas. Compra pela Celcoin anunciada em setembro de 2026
   - Engenheiro de Infraestrutura Cloud, abr 2026 até hoje: AWS com Terraform, manifestos e ConfigMaps do Kubernetes
-  - Tech Lead Full-Stack, abr 2025 a abr 2026: Vue.js, TypeScript, Python, Django
+  - Tech Lead Full-Stack, abr 2025 a abr 2026: Vue.js 3, Pinia, Element Plus, TypeScript, Python, Django
   - Engenheiro de Software Sênior, out 2022 a abr 2025: React, Remix, React Router, TanStack Query, TypeScript
 - **DuAgro**, fintech de crédito rural: Engenheiro de Software, abr 2021 a out 2022
 - **TI.Saúde**, healthtech: Engenheiro de Software, set 2020 a mar 2021

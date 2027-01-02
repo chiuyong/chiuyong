@@ -84,7 +84,7 @@ A study platform for software engineers, in active development: 395 lessons in P
 
 - **Vert Capital**, Brazilian securitization and fund administration firm with over R$142 billion in cumulative issuance. Acquisition by Celcoin announced in September 2026
   - Cloud Infrastructure Engineer, Apr 2026 to present: AWS with Terraform, Kubernetes manifests and ConfigMaps
-  - Tech Lead, Full-Stack, Apr 2025 to Apr 2026: Vue.js, TypeScript, Python, Django
+  - Tech Lead, Full-Stack, Apr 2025 to Apr 2026: Vue.js 3, Pinia, Element Plus, TypeScript, Python, Django
   - Senior Software Engineer, Oct 2022 to Apr 2025: React, Remix, React Router, TanStack Query, TypeScript
 - **DuAgro**, farm credit fintech: Software Engineer, Apr 2021 to Oct 2022
 - **TI.Saúde**, health-tech company: Software Engineer, Sep 2020 to Mar 2021
